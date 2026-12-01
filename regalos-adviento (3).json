@@ -1,0 +1,410 @@
+[
+  {
+    "day": 1,
+    "shape": "square",
+    "giftColor": "gift-white",
+    "title": "Sorpresa del Día 1",
+    "text": "Gran prueba hola",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 2,
+    "shape": "wide",
+    "giftColor": "gift-white",
+    "title": "Sorpresa del Día 2",
+    "text": "Un detalle preparado para el día 2 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 3,
+    "shape": "square",
+    "giftColor": "gift-darkred",
+    "title": "Sorpresa del Día 3",
+    "text": "Un detalle preparado para el día 3 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 4,
+    "shape": "square",
+    "giftColor": "gift-red",
+    "title": "Sorpresa del Día 4",
+    "text": "Un detalle preparado para el día 4 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 5,
+    "shape": "tall",
+    "giftColor": "gift-white",
+    "title": "Sorpresa del Día 5",
+    "text": "Un detalle preparado para el día 5 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 6,
+    "shape": "square",
+    "giftColor": "gift-darkred",
+    "title": "Sorpresa del Día 6",
+    "text": "Un detalle preparado para el día 6 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 7,
+    "shape": "square",
+    "giftColor": "gift-red",
+    "title": "Sorpresa del Día 7",
+    "text": "Un detalle preparado para el día 7 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 8,
+    "shape": "square",
+    "giftColor": "gift-white",
+    "title": "Sorpresa del Día 8",
+    "text": "Un detalle preparado para el día 8 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 9,
+    "shape": "wide",
+    "giftColor": "gift-darkred",
+    "title": "Sorpresa del Día 9",
+    "text": "Un detalle preparado para el día 9 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 10,
+    "shape": "square",
+    "giftColor": "gift-red",
+    "title": "Sorpresa del Día 10",
+    "text": "Un detalle preparado para el día 10 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 11,
+    "shape": "square",
+    "giftColor": "gift-white",
+    "title": "Sorpresa del Día 11",
+    "text": "Un detalle preparado para el día 11 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 12,
+    "shape": "square",
+    "giftColor": "gift-darkred",
+    "title": "Sorpresa del Día 12",
+    "text": "Un detalle preparado para el día 12 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 13,
+    "shape": "square",
+    "giftColor": "gift-red",
+    "title": "Sorpresa del Día 13",
+    "text": "Un detalle preparado para el día 13 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 14,
+    "shape": "square",
+    "giftColor": "gift-white",
+    "title": "Sorpresa del Día 14",
+    "text": "Un detalle preparado para el día 14 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 15,
+    "shape": "wide",
+    "giftColor": "gift-darkred",
+    "title": "Sorpresa del Día 15",
+    "text": "Un detalle preparado para el día 15 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 16,
+    "shape": "tall",
+    "giftColor": "gift-red",
+    "title": "Sorpresa del Día 16",
+    "text": "Un detalle preparado para el día 16 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 17,
+    "shape": "square",
+    "giftColor": "gift-white",
+    "title": "Sorpresa del Día 17",
+    "text": "Un detalle preparado para el día 17 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 18,
+    "shape": "square",
+    "giftColor": "gift-darkred",
+    "title": "Sorpresa del Día 18",
+    "text": "Un detalle preparado para el día 18 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 19,
+    "shape": "square",
+    "giftColor": "gift-red",
+    "title": "Sorpresa del Día 19",
+    "text": "Un detalle preparado para el día 19 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 20,
+    "shape": "square",
+    "giftColor": "gift-white",
+    "title": "Sorpresa del Día 20",
+    "text": "Un detalle preparado para el día 20 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 21,
+    "shape": "wide",
+    "giftColor": "gift-darkred",
+    "title": "Sorpresa del Día 21",
+    "text": "Un detalle preparado para el día 21 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 22,
+    "shape": "square",
+    "giftColor": "gift-red",
+    "title": "Sorpresa del Día 22",
+    "text": "Un detalle preparado para el día 22 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 23,
+    "shape": "square",
+    "giftColor": "gift-white",
+    "title": "Sorpresa del Día 23",
+    "text": "Un detalle preparado para el día 23 de diciembre.",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  },
+  {
+    "day": 24,
+    "shape": "square",
+    "giftColor": "gift-gold24",
+    "title": "¡Feliz Nochebuena!",
+    "text": "El regalo más especial de este calendario. ¡Felices fiestas!",
+    "link": "",
+    "linkLabel": "",
+    "photos": [],
+    "video": "",
+    "voice": "",
+    "coupon": {
+      "enabled": false,
+      "message": "",
+      "signer": ""
+    }
+  }
+]
