@@ -189,11 +189,16 @@
     "day": 11,
     "shape": "square",
     "giftColor": "gift-white",
-    "title": "Sorpresa del Día 11",
-    "text": "Un detalle preparado para el día 11 de diciembre.",
+    "title": "11 de diciembre",
+    "text": "Por acá encontré un par de fotos interesantes mias de pequeño, pero extremadamente pequeño. Te debo un vistazo a mi álbum ultra épico que tengo, que tiene aún más material, aquí te meto un poquito de contexto detrás de las fotos, todas vienen de mi época en Venezuela:\n\nLa primera donde tengo la camisa roja y una chaqueta creo, si no estoy mal fue en el antiguo trabajo de mi papá. Él trabajaba en una distribuidora mayorista de juguetes, y a mi por obvias razones me encantaba estar por allá, yo era famoso entre todos sus compañeros de trabajo.\n\nLa segunda foto no tengo idea, pero es muy iconica en mi familia, debía tener como un año o dos. En cambio en las dos ultimas estaba en el pasillo que quedaba para ir al apartamento donde viviamos, tengo maravillosos recuerdos de ahí, primero por que teniamos el aire acondicionado todo el día, y segundo, por que además de ver televisión y comer, me sentaba en la puerta a hablar con un amigo que debía tener mi misma edad o un poquito más, un vecino muy agradable la verdad.",
     "link": "",
     "linkLabel": "",
-    "photos": [],
+    "photos": [
+      "https://lh3.googleusercontent.com/d/1rglBYJgMsd71lvm7ezRg-00jT1LQIJ0h",
+      "https://lh3.googleusercontent.com/d/1VD4__88PJRqyS65KQTYyR8AS2pTWElaV",
+      "https://lh3.googleusercontent.com/d/1n22yb8kY_fLqHWXGMmU1ei5ZAta1y1tO",
+      "https://lh3.googleusercontent.com/d/180cq7YltQIN3mIJ8CbKHPZ2peozyc9Qh"
+    ],
     "video": "",
     "voice": "",
     "coupon": {
