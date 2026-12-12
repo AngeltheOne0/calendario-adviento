@@ -211,28 +211,32 @@
     "day": 12,
     "shape": "square",
     "giftColor": "gift-red",
-    "title": "Sorpresa del Día 12",
-    "text": "Un detalle preparado para el día 12 de diciembre.",
+    "title": "12 de diciembre",
+    "text": "",
     "link": "",
     "linkLabel": "",
     "photos": [],
     "video": "",
     "voice": "",
     "coupon": {
-      "enabled": false,
-      "message": "",
-      "signer": ""
+      "enabled": true,
+      "message": "Mango hoy mismo, el que tu quieras (amango)",
+      "signer": "Ángel"
     }
   },
   {
     "day": 13,
     "shape": "square",
     "giftColor": "gift-white",
-    "title": "Sorpresa del Día 13",
-    "text": "Un detalle preparado para el día 13 de diciembre.",
+    "title": "13 de diciembre",
+    "text": "Quiero compartirte un poquito de mi historia como parte del regalo del día de hoy, con más fotos mías de pequeño, pero con una persona muy importante en mi infancia como lo fue Miranda para mi. Se que el día de hoy no es mucho, pero son recuerdos lindos que tengo que me gustaría compartirtelos. (dato adicional, no se que me pasó en la segunda foto que tengo una cara de asco grandisima JAJAJAJJAJAJ).\n\nAdemás una foto de Dylan y yo en una piscina en un hotel de Santa Marta, creo que fue en marzo 2020 por mi cumpleaños, un contexto interesante detrás, recuerdo que anunciaron cuarentena y todas esas medidas con nosotros por allá de viaje, quien diría que ese sería el último viaje que haría hasta ahora con mis papás y mi hermano.",
     "link": "",
     "linkLabel": "",
-    "photos": [],
+    "photos": [
+      "https://lh3.googleusercontent.com/d/1Mzm6NfTOaDPbZdqwh26PVQ9C3GuPhbu8",
+      "https://lh3.googleusercontent.com/d/1i2hUfc0sLitGQt0n6-ybCCxcSzkv4uZD",
+      "https://lh3.googleusercontent.com/d/1YztLTeBUtuktUoytTlNZbQdaFerqioNh"
+    ],
     "video": "",
     "voice": "",
     "coupon": {
