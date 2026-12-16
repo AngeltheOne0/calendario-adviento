@@ -284,16 +284,16 @@
     "shape": "square",
     "giftColor": "gift-white",
     "title": "Sorpresa del Día 16",
-    "text": "Un detalle preparado para el día 16 de diciembre.",
+    "text": "Hoy nos vamos a ver, y ojalá sea (o haya sido) un día maravilloso. Como se que te encantan mis fotos de chiquito, te voy a mandar a mi whatsapp un pequeño video mostrandote mi álbum de fotos, hay cositas muy curiosas ahí, descubrelo.",
     "link": "",
     "linkLabel": "",
     "photos": [],
     "video": "",
     "voice": "",
     "coupon": {
-      "enabled": false,
-      "message": "",
-      "signer": ""
+      "enabled": true,
+      "message": "Video de mi álbum",
+      "signer": "Ángel"
     }
   },
   {
